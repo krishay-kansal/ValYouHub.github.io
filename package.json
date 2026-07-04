@@ -1,0 +1,23 @@
+{
+  "name": "valyouhub",
+  "version": "1.0.0",
+  "description": "ValYou Hub - Learn Financial Valuation",
+  "main": "aos-init.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krishay-kansal/ValYouHub.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/krishay-kansal/ValYouHub.github.io/issues"
+  },
+  "homepage": "https://github.com/krishay-kansal/ValYouHub.github.io#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}

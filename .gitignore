@@ -1,0 +1,19 @@
+# Node modules
+node_modules/
+
+# Package manager lock files
+package-lock.json
+
+# Build outputs
+dist/
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
